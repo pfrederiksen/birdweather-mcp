@@ -5,6 +5,13 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.6] — 2026-12-17
+
+### Changed
+
+- Docker image now builds on the python:3.15-slim base (was python:3.12-slim).
+- Updated the GitHub Actions used for CI, image publishing and PyPI publishing.
+
 ## [0.2.5] — 2026-11-15
 
 ### Added
@@ -118,6 +125,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Docs: README, self-hosting guide, tool reference with live samples, contributing, security policy.
 - Pytest suite with mocked unit tests and optional `@pytest.mark.live` smoke (set `BIRDWEATHER_TEST_STATION_ID`).
 
+[0.2.6]: https://github.com/pfrederiksen/birdweather-mcp/releases/tag/v0.2.6
 [0.2.5]: https://github.com/pfrederiksen/birdweather-mcp/releases/tag/v0.2.5
 [0.2.4]: https://github.com/pfrederiksen/birdweather-mcp/releases/tag/v0.2.4
 [0.2.3]: https://github.com/pfrederiksen/birdweather-mcp/releases/tag/v0.2.3
